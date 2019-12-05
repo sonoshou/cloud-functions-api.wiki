@@ -141,7 +141,8 @@ function doPost(e) {
 
 ### 1-6. デプロイされたAPIにアクセスする
 
-- `https://script.googleusercontent.com/macros/`から始まるAPIが作成されたので、試しにアクセスしてみる。
+- `https://script.googleusercontent.com/macros/`から始まるAPIが作成されたので、試しにウェブブラウザでアクセスしてみる。
+  - `doGet()` 関数でアクセスした時のプログラムが記述されている。
 - 以下はアクセスした時のレスポンスの例
 
 ```json
